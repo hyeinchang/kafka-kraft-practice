@@ -34,5 +34,9 @@ services:
       #KAFKA_SSL_KEY_CREDENTIALS: key_creds
       #KAFKA_SSL_TRUSTSTORE_FILENAME: kafka.truststore.jks
       #KAFKA_SSL_TRUSTSTORE_CREDENTIALS: truststore_creds
+    #volumes:
+    #  - ./data/kafka:/var/lib/kafka/data
     volumes:
-      - ./data/kafka:/var/lib/kafka/data
+      - kafka_data:/var/lib/kafka/data
+volumes:
+  kafka_data:
